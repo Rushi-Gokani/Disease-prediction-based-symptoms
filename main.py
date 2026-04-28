@@ -14,6 +14,8 @@ import seaborn as sn
 import matplotlib.pyplot as plt
 
 
+import utils.transport
+import utils.session
 class DiseasePrediction:
     # Initialize and Load the Config File
     def __init__(self, model_name=None):
